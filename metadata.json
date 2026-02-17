@@ -1,0 +1,8 @@
+{
+  "name": "Vercel PNSafe AI Monitoring",
+  "description": "Sistema inteligente de monitoramento e segurança para Passagens de Nível (PN), otimizado para detecção de violações de parada.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
